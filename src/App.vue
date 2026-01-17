@@ -71,7 +71,7 @@
       </form>
 
       <Spinner v-if="cargando" />
-      <Cotizacion v-if="mostrarResultado" :cotizacion="cotizacion" />
+      <Cotizacion v-if="mostrarResultado" :cotizacion="cotizacion!" />
 
     </div>
   </div>

@@ -1,16 +1,14 @@
 <script setup lang="ts">
     interface Cotizacion {
-    IMAGEURL: string
-    PRICE: string
-    HIGHDAY: string
-    LOWDAY: string
-    CHANGEPCT24HOUR: string
-    LASTUPDATE: string
+        IMAGEURL: string
+        PRICE: string
+        HIGHDAY: string
+        LOWDAY: string
+        CHANGEPCT24HOUR: string
+        LASTUPDATE: string
     }
 
-    defineProps<{
-    cotizacion: Cotizacion
-    }>()
+    defineProps<{ cotizacion: Cotizacion }>()
 </script>
 
 <template>
