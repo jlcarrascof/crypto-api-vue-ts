@@ -75,7 +75,7 @@ import { ref, onMounted, computed } from 'vue'
         }
 
         const mostrarResultado = computed<boolean>(() => {
-            return Object.values(cotizacion.value).length > 0
+            return cotizacion.value !== null
         })
 
         return {
