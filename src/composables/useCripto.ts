@@ -37,7 +37,16 @@ import { ref, onMounted, computed } from 'vue'
         { codigo: 'GBP', texto: 'Libra Esterlina' },
     ])
 
-    const cotizacion = ref<Cotizacion | Record<string, never>>({})
+    const cotizacion = ref<Cotizacion>({
+        IMAGEURL: '',
+        PRICE: '',
+        HIGHDAY: '',
+        LOWDAY: '',
+        CHANGEPCT24HOUR: '',
+        LASTUPDATE: ''
+    })
+
+
     const cargando = ref<boolean>(false)
 
     onMounted(() => {
@@ -50,7 +59,14 @@ import { ref, onMounted, computed } from 'vue'
 
     const obtenerCotizacion = async (cotizar: Cotizar): Promise<void> => {
         cargando.value = true
-        cotizacion.value = {}
+        cotizacion.value = {
+            IMAGEURL: '',
+            PRICE: '',
+            HIGHDAY: '',
+            LOWDAY: '',
+            CHANGEPCT24HOUR: '',
+            LASTUPDATE: ''
+        }
 
         try {
             const { moneda, criptomoneda } = cotizar
