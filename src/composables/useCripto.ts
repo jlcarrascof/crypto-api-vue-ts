@@ -37,7 +37,7 @@ import { ref, onMounted, computed } from 'vue'
             { codigo: 'GBP', texto: 'Libra Esterlina' },
         ])
 
-        const cotizacion = ref<Partial<Cotizacion>>({})
+        const cotizacion = ref<Cotizacion | null>(null)        
         const cargando = ref<boolean>(false)
 
         onMounted(() => {
